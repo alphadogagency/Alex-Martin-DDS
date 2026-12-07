@@ -60,9 +60,13 @@ At Alex Martin, DDS, we offer several implant solutions depending on your needs,
 
 The full implant placement process typically takes several months. After the implant is placed, it needs time to fuse with the jawbone in a process called osseointegration. Once healing is complete, a custom crown, bridge, or full arch restoration is attached to complete your smile.
 
+Your implant treatment timeline with Alex Martin, DDS, will depend on the number of teeth being replaced, your oral health, healing, and whether additional procedures are needed.
+
 ### Are dental implants painful or uncomfortable?
 
 Most patients report that implant placement is more comfortable than expected. We use advanced techniques and offer anxiety-relieving medication to help you stay relaxed during treatment. Mild soreness afterward is normal, but it is typically manageable and temporary. After your dental implants have fully healed, they will look, feel, and function just like normal teeth.
+
+Dental implant treatment is performed with measures designed to keep you comfortable. Some soreness or swelling may occur after implant placement, but your dental team will provide appropriate aftercare instructions. Alex Martin, DDS also offers anxiety-relieving medication for patients who experience dental anxiety or feel nervous about dental procedures.
 
 ### What types of dental implants are available at Alex Martin, DDS?
 

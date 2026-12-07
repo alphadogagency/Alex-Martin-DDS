@@ -8,7 +8,9 @@ Alex Martin, DDS offers a range of oral surgery services to address various dent
 
 ## Frenectomies
 
-[Dr. Alex Martin](/about-us/meet-our-team/)[](/about-us/meet-our-team/) offers frenectomy services to address tongue-tie and lip-tie conditions. A frenectomy is a minor surgical procedure that involves removing a small piece of tissue that may restrict the movement of your tongue or lips.
+<figure class="prose-photo inset"><img src="/images/services/oral-surgery-scottsdale-az-dentist.webp" alt="Dental operatory at Alex Martin DDS in Scottsdale, AZ" width="400" height="267" loading="lazy" /></figure>
+
+[Dr. Alex Martin](/about-us/meet-our-team/) offers frenectomy services to address tongue-tie and lip-tie conditions. A frenectomy is a minor surgical procedure that involves removing a small piece of tissue that may restrict the movement of your tongue or lips.
 
 This procedure can help improve speech, breastfeeding, and overall oral health. If you or your child is experiencing difficulties with speech, eating, or breastfeeding, schedule a consultation with Dr. Martin to discuss whether a frenectomy is right for you.
 

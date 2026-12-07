@@ -5,6 +5,18 @@ import PageHead from '../../components/PageHead.astro';
 import VisitCard from '../../components/VisitCard.astro';
 import { services } from '../../data/site';
 const pages = await getCollection('pages');
+const treatments: Record<string, string[]> = {
+  '/our-services/preventive-dentistry/': ['Dental Exams', 'Dental Cleanings', 'Kids’ Dental Cleanings', 'Desensitizing Treatments', 'Digital Cavity Detection', 'Custom Mouthguards'],
+  '/our-services/restorative-dentistry/': ['Dental Fillings', 'Dental Crowns and Bridges', 'Dentures', 'Dental Implants', 'All-on-4 Implants', 'Full Mouth Reconstruction'],
+  '/our-services/cosmetic-dentistry/': ['Smile Makeovers', 'Take-Home Teeth Whitening', 'In-Office Teeth Whitening', 'Dental Veneers', 'Gum Contouring'],
+  '/our-services/invisalign/': ['Invisalign', 'ClearCorrect Aligners'],
+  '/our-services/emergency-dentistry/': ['Same-Day Emergency Dental Appointments'],
+  '/our-services/oral-surgery/': ['Dental Extractions', 'Wisdom Teeth Removal', 'Frenectomy', 'Single Root Canal'],
+  '/our-services/sedation-dentistry/': ['Oral Conscious Sedation', 'Comforting Amenities for Dental Anxiety'],
+  '/our-services/periodontal-treatment/': ['Periodontal Exams', 'Periodontal Deep Cleanings', 'Arestin Treatment', 'Cosmetic Gum Contouring'],
+  '/our-services/sleep-apnea/': ['Sleep Apnea Screenings', 'Sleep Apnea Oral Appliances'],
+  '/our-services/tmj-therapy/': ['Custom Oral Appliances for Bruxism'],
+};
 const describe = (href: string) => pages.find((p) => `/${p.id}/` === href)?.data.description ?? '';
 ---
 <Base title="Dental Services In Scottsdale, AZ | Alex Martin, DDS" description="At Alex Martin, DDS, we offer a wide variety of dental services to meet our patients' needs. View our list of services here.">
@@ -12,14 +24,17 @@ const describe = (href: string) => pages.find((p) => `/${p.id}/` === href)?.data
   <div class="page-body page-inset">
     <div class="prose">
       <figure class="prose-photo"><img src="/images/operatory.webp" alt="A dental operatory at the Alex Martin DDS office in Scottsdale" width="814" height="560" /></figure>
-      <p>At Alex Martin, DDS, we offer a wide variety of dental services to meet our patients’ needs. The entire family is welcome to visit our dental office in Scottsdale to receive the care they need, whether it’s routine prevention, smile restoration, orthodontics, or more specialized treatments for sleep apnea or TMJ.</p>
+      <p>At Alex Martin, DDS, we offer a wide variety of dental services to meet our patients’ needs. The entire family is welcome to visit our dental office in Scottsdale to receive the care they need, whether it’s routine prevention, smile restoration, orthodontics, or more specialized treatments for sleep apnea or TMJ. No matter what brings you to our office, you can rely on <a href="/about-us/meet-our-team/">Dr. Martin and his team</a> to prioritize comfortable, convenient care, offering comforting amenities, a soothing, family-friendly office environment, and gentle sedation to ease dental anxiety.</p>
       <ul class="service-index">
         {services.map((s) => <li>
           <h2><a href={s.href}>{s.label}</a></h2>
           <p>{describe(s.href)}</p>
+          {treatments[s.href] && <p class="service-treatments">{treatments[s.href].join(' · ')}</p>}
           {s.children && <ul class="service-children">{s.children.flatMap((c) => [c, ...(c.children ?? [])]).map((c) => <li><a href={c.href}>{c.label}</a></li>)}</ul>}
         </li>)}
       </ul>
+      <h2>Experience Modern, Comfortable Care With Alex Martin, DDS</h2>
+      <p>Our dental services are delivered with advanced technologies to ensure our patients can receive precise results and a comfortable experience at every visit. When you choose us for your dental care, you can simply relax and leave the rest to us! <a href="tel:+1-480-860-1993">Contact us today</a> to schedule your dental appointment in Scottsdale.</p>
     </div>
     <aside class="page-aside" aria-label="Visit information"><VisitCard /></aside>
   </div>

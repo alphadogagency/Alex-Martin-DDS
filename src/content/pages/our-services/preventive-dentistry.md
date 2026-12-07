@@ -72,7 +72,9 @@ A custom mouthguard can help prevent dental injuries, such as chipped or broken 
 
 ## Mouth Guards For Bruxism
 
-[](/)Dr. Alex Martin understands the discomfort and potential damage associated with bruxism, or teeth grinding. A custom-made mouthguard can provide a protective barrier between your teeth, reducing the wear and tear caused by this unconscious habit.
+<figure class="prose-photo inset"><img src="/images/services/preventive-dentistry-scottsdale-az.webp" alt="Dr. Alex Martin discussing a dental plan with his patient" width="400" height="267" loading="lazy" /></figure>
+
+Dr. Alex Martin understands the discomfort and potential damage associated with bruxism, or teeth grinding. A custom-made mouthguard can provide a protective barrier between your teeth, reducing the wear and tear caused by this unconscious habit.
 
 If you're experiencing jaw pain, headaches, or notice worn-down teeth, it's time to take action.
 

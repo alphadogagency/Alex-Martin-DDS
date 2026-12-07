@@ -245,3 +245,5 @@ address{font-style:normal;font-size:16px;line-height:1.7;margin:18px 0 14px}
 .prose-photo.inset img{height:auto;display:block}
 .prose::after{content:"";display:block;clear:both}
 @media(max-width:760px){.prose-photo.inset{float:none;width:100%;max-width:400px;margin:20px 0}}
+
+.service-index .service-treatments{margin-top:8px;font-size:15px;opacity:.82}

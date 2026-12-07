@@ -8,7 +8,9 @@ source: "https://www.alexmartindds.com/our-services/restorative-dentistry/"
 
 ## Single Dental Implants
 
-[Single dental implants](/our-services/restorative-dentistry/dental-implants/)[](/our-services/restorative-dentistry/dental-implants/) are an ideal solution for replacing just one missing tooth. Our dentist will top your dental implant with a custom-shaded dental crown designed to look just like the rest of your natural teeth!
+<figure class="prose-photo inset"><img src="/images/services/restorative-dentistry-scottsdale-az.webp" alt="Dr. Alex Martin reviewing a patient's dental x-rays" width="400" height="267" loading="lazy" /></figure>
+
+[Single dental implants](/our-services/restorative-dentistry/dental-implants/) are an ideal solution for replacing just one missing tooth. Our dentist will top your dental implant with a custom-shaded dental crown designed to look just like the rest of your natural teeth!
 
 ## All-on-4 Implants
 
