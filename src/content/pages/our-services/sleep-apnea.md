@@ -8,6 +8,9 @@ Alex Martin, DDS offers comprehensive treatment options for sleep apnea, a sleep
 
 ## Find Relief For Your Sleep Apnea In Scottsdale
 
+<figure class="prose-photo inset"><img src="/images/services/sleep-apnea-treatment-scottsdale-az-dentist.webp" alt="The front office staff of Alex Martin, DDS in Scottsdale, AZ" width="400" height="267" loading="lazy" /></figure>
+
+
 Are you fed up with waking up feeling groggy? Have you been told you snore or stop breathing while sleeping? If you answered “yes” to either of these questions, you could be dealing with sleep apnea in Scottsdale. The team at Alex Martin, DDS has the solution you need in a simple sleep appliance. Sleep apnea treatment with Alex Martin and his team is designed to help you:
 - Enjoy a good night’s sleep without interruption
 - Eliminate snoring that can bother your bed partner

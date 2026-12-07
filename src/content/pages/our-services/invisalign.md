@@ -8,6 +8,9 @@ It’s never too late to straighten your smile, and Alex Martin, DDS can help, w
 
 ## Comfortable, Convenient Clear Aligners
 
+<figure class="prose-photo inset"><img src="/images/services/clear-aligners-scottsdale-az-dentist.webp" alt="Inside look at the dental operatories at Alex Martin DDS in Scottsdale, AZ" width="400" height="267" loading="lazy" /></figure>
+
+
 Clear aligner therapy has become a top alternative to traditional metal braces, trusted for over two decades as a comfortable, discreet orthodontic treatment solution. While traditional braces work well, [our patients](/new-patients/) often find the metal brackets and wires uncomfortable, inconvenient and highly visible. Invisalign overcame these obstacles and quickly became a hit with teens and adults alike.
 
 We offers Invisalign and ClearCorrect, both of which work in similar ways. ClearCorrect offers a budget-friendly price point, while Invisalign remains the top clear aligner system and is delivered by our Invisalign Preferred Provider. At your orthodontic consultation, our team will go over both options and help you select the best clear aligner system for you.
@@ -33,6 +36,9 @@ The top benefits of Invisalign orthodontics include:
 - Efficient: Invisalign treatment is often faster than traditional braces, allowing you to achieve a straighter smile in a shorter amount of time.
 
 ## The Clear Aligner Treatment Process
+
+<figure class="prose-photo inset"><img src="/images/services/scottsdale-az-clear-aligners-dentist.webp" alt="Back office at Alex Martin DDS in Scottsdale, AZ" width="400" height="267" loading="lazy" /></figure>
+
 
 After your complete your orthodontic consultation with [Dr. Martin](/about-us/meet-our-team/) and determine the best system for you, our team will take comfortable digital impressions and use them to craft your sets of custom-made aligners. You'll visit our office throughout the duration of your treatment to switch sets of aligners and track your progress. You’ll wear each set of aligners for about two weeks before advancing to the next set in the series.
 

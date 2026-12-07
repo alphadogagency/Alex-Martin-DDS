@@ -7,6 +7,9 @@ source: "https://www.alexmartindds.com/new-patients/"
 A warm welcome to our dental family! At the office of [Alex Martin, DDS](/), we're committed to providing personalized, high-quality dental care in a comfortable and welcoming environment. As a close-knit, privately owned practice, we treat each patient like family. We strive to create a relaxing and stress-free experience for you.
 
 Your initial visit with us will be comprehensive and informative. We'll take the time to get to know you and understand your specific dental needs. During your first visit, you can expect to spend about an hour and a half with us. We'll perform the following:
+
+<figure class="prose-photo inset"><img src="/images/services/new-patients-scottsdale-az-dentist.webp" alt="Dr. Alex Martin discussing dental care options with a new patient at his office" width="400" height="267" loading="lazy" /></figure>
+
 - Comprehensive Oral Examination: A thorough examination of your teeth, gums, and oral tissues.
 - Digital X-rays: To assess the health of your teeth, gums, and jawbone.
 - Periodontal Evaluation: To check for signs of [gum disease](/our-services/periodontal-treatment/).

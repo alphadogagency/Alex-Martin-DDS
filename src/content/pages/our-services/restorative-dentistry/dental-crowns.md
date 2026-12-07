@@ -11,6 +11,9 @@ Ready to rebuild your smile? Choose Alex Martin, DDS for top dental crowns and b
 Beautiful restorations are available using modern technology, including intraoral cameras for up-close looks inside your mouth. So there’s no reason to settle for teeth that don’t function properly or that cause embarrassment. [Dr. Alex Martin and his team](/about-us/meet-our-team/) can use crowns and bridges to give you back a complete smile and make it possible to enjoy all your favorite foods again.
 
 Some of the ways our Scottsdale dental team can use a crown or bridge to repair your smile include:
+
+<figure class="prose-photo inset"><img src="/images/services/dental-crowns-scottsdale-az-dentist.webp" alt="Dr. Alex Martin discussing how dental crowns can help restore a patient's smile" width="400" height="267" loading="lazy" /></figure>
+
 - Crowns for Tooth Repair – If you have a damaged or diseased tooth, we’ll cap it with a custom crown to strengthen the tooth and prevent additional problems with it.
 - Standard Fixed Bridge – A traditional bridge will attach to your healthy teeth on either end, filling in smile gaps and giving you back a comfortable bite.
 - Implant-Supported Crown – Dr. Martin can replace a missing tooth by attaching a crown to a [dental implant](/our-services/restorative-dentistry/dental-implants/) that a specialist places in your jaw.

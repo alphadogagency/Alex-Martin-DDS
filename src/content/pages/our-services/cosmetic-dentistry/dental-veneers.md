@@ -6,6 +6,9 @@ source: "https://www.alexmartindds.com/our-services/cosmetic-dentistry/dental-ve
 ---
 Alex Martin, DDS offers a range of veneer options to enhance your smile's beauty and function. Porcelain veneers are the most popular choice due to their durability, stain resistance, and natural appearance. They can effectively address various [cosmetic concerns](/our-services/cosmetic-dentistry/) like chips, cracks, gaps, discoloration, or misalignment.
 
+<figure class="prose-photo inset"><img src="/images/services/dental-veneers-scottsdale-az-dentist.webp" alt="Front desk coordinator at Alex Martin DDS in Scottsdale, AZ" width="400" height="267" loading="lazy" /></figure>
+
+
 Ready to make a lasting impression with your new smile? Improve your confidence with beautiful results designed to last years! [Dr. Alex Martin and his team](/about-us/meet-our-team/) can provide a beautiful smile you can be proud of! Our top dental veneers from Alex Martin, DDS offer you:
 - Smile improvement in just two visits in most cases
 - Long-lasting results

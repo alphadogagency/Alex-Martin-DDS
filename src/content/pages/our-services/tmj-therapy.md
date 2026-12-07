@@ -8,6 +8,9 @@ Do you suffer from teeth grinding, or any other symptoms of TMJ disorder? Alex M
 
 ## What Is TMJ?
 
+<figure class="prose-photo inset"><img src="/images/services/news_block_2_mobile.webp" alt="Dental operatory at Alex Martin, DDS in Scottsdale, AZ" width="450" height="302" loading="lazy" /></figure>
+
+
 Your temporomandibular joints (TMJs) are complex joints that are positioned on either side of your head to allow your jaw to move. When they are working properly, you likely won't even notice your TMJ joints; but, when irritated or inflamed, the TMJ can cause a significant amount of pain when opening and closing the mouth. Teeth grinding (also known as bruxism) is both a cause of and a symptom of TMJ disorder.
 
 ## Treating The Symptoms Of TMJ At Alex Martin, DDS

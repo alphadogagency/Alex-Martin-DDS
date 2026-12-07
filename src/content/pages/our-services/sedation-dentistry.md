@@ -9,6 +9,9 @@ At Alex Martin, DDS, you can receive the care you need in a supportive, comforti
 ## Relieving Dental Anxiety In Scottsdale
 
 It’s not uncommon to be a little nervous when going to the dentist. The most important thing is to not let dental anxiety or fear prevent you from enjoying a healthy, beautiful smile. At Alex Martin, DDS, you’ll find experts at relieving dental anxiety in Scottsdale. Our gentle touch, combined with years of experience, will help you:
+
+<figure class="prose-photo inset"><img src="/images/services/sedation-dentistry-scottsdale-az.webp" alt="Waiting room at Alex Martin, DDS in Scottsdale, AZ" width="400" height="267" loading="lazy" /></figure>
+
 -  Relax in the dental chair
 - Receive the care your smile needs for its optimal health and appearance
 - Catch and treat oral health concerns early on

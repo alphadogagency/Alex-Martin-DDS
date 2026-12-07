@@ -5,6 +5,9 @@ description: "We understand that dental care can be a significant investment and
 source: "https://www.alexmartindds.com/new-patients/dental-insurance-financing/"
 ---
 We understand that dental care can be a significant investment. We strive to make quality dental care accessible to everyone. We accept a variety of insurance plans, including:
+
+<figure class="prose-photo inset"><img src="/images/services/dental-insurance-financing-scottsdale-az.webp" alt="The Alex Martin, DDS staff working to schedule patient's dental appointments" width="400" height="267" loading="lazy" /></figure>
+
 - Aetna
 - Blue Cross
 - Delta Dental

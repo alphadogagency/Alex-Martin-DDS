@@ -8,6 +8,9 @@ At Alex Martin, DDS, our team can help you replace any number of missing teeth w
 
 ## Enjoy A Complete Smile With Dental Implants In Scottsdale
 
+<figure class="prose-photo inset"><img src="/images/services/dental-implants-scottsdale-az-dentist.webp" alt="Dr. Alex Martin of Alex Martin, DDS in Scottsdale, AZ" width="400" height="267" loading="lazy" /></figure>
+
+
 If you’re missing one or more teeth, you may think that a traditional bridge is the only option you have for getting back a full smile. However, Scottsdale dental implants provide an excellent alternative to a bridge to [restore your smile](/our-services/restorative-dentistry/) and give you back a strong bite. Dental implant restorations from Alex Martin, DDS will help you:
 - Enjoy a long-term tooth replacement solution
 - Smile with confidence

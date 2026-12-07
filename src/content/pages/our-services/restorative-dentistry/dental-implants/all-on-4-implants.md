@@ -8,6 +8,9 @@ Looking for a tooth loss solution? Secure your new smile without stress, with Al
 
 ## Why Choose All-on-4® Dental Implants?
 
+<figure class="prose-photo inset"><img src="/images/services/all-on-4-dental-implants-scottsdale-az-dentist.webp" alt="The dental team at Alex Martin, DDS in Scottsdale, AZ" width="400" height="225" loading="lazy" /></figure>
+
+
 If you’re tired of dealing with [removable dentures](/our-services/restorative-dentistry/), it's time to explore your options with All-on-4 dental implants in Scottsdale. With this innovative dental implant technique, Dr. Martin secures full arches of fixed teeth to just four implants. Our treatment can make it possible for you to smile confidently, enjoy a strong, functional smile and enjoy a wider variety of hearty foods again.
 
 ## Strong, Beautiful Smiles With All-on-4

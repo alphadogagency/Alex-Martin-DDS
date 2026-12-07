@@ -8,6 +8,9 @@ We offer a range of cosmetic dentistry services at our [Scottsdale dental office
 
 ## Veneers
 
+<figure class="prose-photo inset"><img src="/images/services/cosmetic-dentistry-scottsdale-az.webp" alt="Dr. Alex Martin discussing cosmetic dentistry options with a patient" width="400" height="267" loading="lazy" /></figure>
+
+
 Dr. Alex Martin offers a range of [veneer options](/our-services/cosmetic-dentistry/dental-veneers/) to enhance your smile's beauty and function. Porcelain veneers are the most popular choice due to their durability, stain resistance, and natural appearance. They can effectively address various cosmetic concerns like chips, cracks, gaps, discoloration, or misalignment.
 
 While porcelain is the gold standard, other materials like composite resin can be used for less extensive cosmetic needs. Composite veneers are a more affordable option, but they may not be as durable or long-lasting as porcelain.
@@ -42,6 +45,9 @@ Transform your smile with a custom smile makeover! A smile makeover at Alex Mart
 - Dental Bonding: Dental bonding involves applying a tooth-colored resin material to repair minor chips, cracks, or gaps in your teeth. This minimally invasive procedure can be completed in a single visit.
 
 ## Gum Contouring For Gummy Smiles
+
+<figure class="prose-photo inset"><img src="/images/services/scottsdale-az-cosmetic-dentistry.webp" alt="Front walkway view of Alex Martin DDS in Scottsdale, AZ" width="400" height="267" loading="lazy" /></figure>
+
 
 Is the appearance of your gums distracting from your beautiful smile? An excess of gum tissue covering your teeth is known as a gummy smile. At Alex Martin, DDS, we offer gum contouring to treat gummy smiles in Scottsdale. When you visit [our office](/about-us/) for fast, painless gum gum treatment, you'll experience:
 - Fast results, noticeable after one appointment

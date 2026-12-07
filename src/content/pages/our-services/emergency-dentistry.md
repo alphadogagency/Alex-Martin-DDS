@@ -10,6 +10,9 @@ Offering top emergency dentistry in Scottsdale and beyond, our team will relieve
 
 ## Fast Emergency Dentistry In Scottsdale
 
+<figure class="prose-photo inset"><img src="/images/services/emergency-dentistry-scottsdale-az.webp" alt="Dr. Alex Martin providing emergency dental care for a patient" width="400" height="266" loading="lazy" /></figure>
+
+
 [Dr. Alex Martin](/about-us/meet-our-team/) and his team understand dental disasters can happen at any time, leading to broken teeth or damaged [dental restorations](/our-services/restorative-dentistry/) like bridges or crowns. Fortunately, our Scottsdale dental team is available for emergency appointments, even scheduling same-day emergency exams in most cases, so you can receive the care you need and relieve your painful symptoms. When you visit us for urgent dental care, Dr. Martin and his team will:
 - Assess your immediate dental concern
 - Work to relieve your pain as quickly as possible

@@ -10,6 +10,9 @@ Our top preventive dental services include:
 
 ## Dental Exam
 
+<figure class="prose-photo inset"><img src="/images/services/scottsdale-az-preventive-dentistry.webp" alt="Patient visiting Alex Martin DDS for a preventive dental cleaning" width="400" height="225" loading="lazy" /></figure>
+
+
 Alex Martin, DDS is dedicated to providing personalized and thorough dental care. During your routine dental exam, Dr. Martin will carefully examine your teeth, gums, and oral health. He will also discuss preventive care measures, such as regular cleanings and screenings, to help you maintain optimal oral health.
 
 During your dental exam with [Dr. Alex Martin](/about-us/meet-our-team/), you can expect a comprehensive evaluation of your oral health. Dr. Martin will carefully examine your teeth, gums, and oral tissues to identify any potential issues. He will also discuss preventive measures like regular cleanings, fluoride treatments, and dental sealants to help you maintain optimal oral health. Additionally, Dr. Martin will provide guidance on proper oral hygiene practices and address any questions or concerns you may have.
@@ -39,6 +42,9 @@ During your dental exam, Dr. Alex Martin and his team will use an intraoral came
 Intraoral cameras are a safe and effective tool that can help you maintain optimal oral health. Contact our office today to experience the difference with our intraoral camera.
 
 ## Diagnodent (Caries Detection)
+
+<figure class="prose-photo inset"><img src="/images/services/preventive-dentistry-in-scottsdale-az.webp" alt="Patient discussing his dental health with a hygienist at Alex Martin DDS in Scottsdale, AZ" width="400" height="267" loading="lazy" /></figure>
+
 
 Diagnodent is a state-of-the-art dental laser cavity detection device used by Dr. Alex Martin to identify tooth decay at its earliest stages. This advanced technology emits a low-level laser light that penetrates tooth enamel and dentin. By measuring the light’s reflection, the Diagnodent can detect decay before it becomes visible to the naked eye. This early detection allows for prompt treatment, preventing the need for more extensive procedures and preserving tooth structure.
 

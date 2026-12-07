@@ -26,6 +26,9 @@ We offer a variety of crown materials to suit your specific needs and preference
 ## Dental Bridges
 
 Dr. Alex Martin is committed to helping you regain a complete and functional smile. Dental bridges are a fantastic option for replacing missing teeth and improving your overall oral health. We offer a variety of bridge types to suit your specific needs and preferences:
+
+<figure class="prose-photo inset"><img src="/images/services/scottsdale-az-restorative-dentistry.webp" alt="Patient discussing restorative dentistry options with the dentist at Alex Martin, DDS" width="400" height="267" loading="lazy" /></figure>
+
 - Traditional Bridges: This is the most common and versatile type. It consists of two or more dental crowns placed on healthy teeth on either side of the gap. These crowns act as anchors for a custom-made replacement tooth (or pontic) in between, effectively "bridging" the gap and restoring your smile.
 - Cantilever Bridges: This option is ideal when there are healthy teeth on only one side of the missing tooth gap. A single crown is placed on the adjacent tooth, and the replacement tooth cantilevers (extends) out from that crown. While less common than traditional bridges, cantilever bridges can be a valuable option in some situations.
 - Maryland Bridges: Also known as resin-bonded bridges, these offer a minimally invasive solution. Unlike traditional bridges that require full crowns, Maryland bridges use a metal framework bonded to the backs of the adjacent teeth for support. This makes them a good choice for patients who want to preserve as much natural tooth structure as possible.

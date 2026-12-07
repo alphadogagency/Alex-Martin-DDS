@@ -8,6 +8,9 @@ Ready to achieve your brightest smile? Alex Martin, DDS offers professional teet
 
 ## Brighten Your Smile With Teeth Whitening In Scottsdale
 
+<figure class="prose-photo inset"><img src="/images/services/teeth-whitening-scottsdale-az-dentist.webp" alt="Alex Martin DDS front desk coordinator" width="400" height="267" loading="lazy" /></figure>
+
+
 A number of reasons may cause your smile to become discolored, stained or faded, including the foods and drinks you consume and lifestyle habits like tobacco use. If your smile has become darkened or yellowed, top teeth whitening treatments in Scottsdale are available from Alex Martin, DDS! We use in-office and take-home whitening treatments from leading brand Opalescence to help patients enhance their confidence and make a stunning first impression with a beautiful, white smile.
 
 ## In-Office Teeth Whitening

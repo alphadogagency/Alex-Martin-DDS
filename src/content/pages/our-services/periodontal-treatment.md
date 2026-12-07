@@ -8,6 +8,9 @@ Alex Martin, DDS offers comprehensive periodontal treatment to address gum disea
 
 ## Arestin
 
+<figure class="prose-photo inset"><img src="/images/services/periodontal-treatment-scottsdale-az-dentist.webp" alt="Patient visiting Alex Martin DDS for periodontal treatment" width="400" height="267" loading="lazy" /></figure>
+
+
 Arestin is a prescription antibiotic specifically designed to treat periodontitis, a severe form of gum disease. It's administered directly into the deep pockets around the teeth where bacteria thrive. Once applied, Arestin slowly releases minocycline, a powerful antibiotic, over a period of several weeks. This targeted delivery helps to eliminate harmful bacteria and reduce inflammation, promoting healing and tissue regeneration.
 
 By using Arestin in conjunction with scaling and root planing, a deep cleaning procedure, [Dr. Alex Martin](/about-us/meet-our-team/) can effectively treat periodontitis and prevent further damage to your gums and teeth.

@@ -239,3 +239,9 @@ address{font-style:normal;font-size:16px;line-height:1.7;margin:18px 0 14px}
 .footer-social{margin-top:8px!important;padding-top:8px!important;border-top:1px solid var(--rule)}
 @media(max-width:1100px){.videos{gap:45px;padding-block:64px}}
 @media(max-width:760px){.videos{display:block;padding-block:54px}.videos h2{font-size:35px}.video-list{margin-top:28px}}
+
+/* Service page photos carried over from the current site (400px originals, shown inset) */
+.prose-photo.inset{float:right;width:min(44%,330px);aspect-ratio:auto;margin:6px 0 20px 32px;border-radius:20px}
+.prose-photo.inset img{height:auto;display:block}
+.prose::after{content:"";display:block;clear:both}
+@media(max-width:760px){.prose-photo.inset{float:none;width:100%;max-width:400px;margin:20px 0}}
