@@ -16,7 +16,7 @@ export const videos = [
 ];
 export const formsHref = 'https://forms.mydentistlink.com/ab6c17b3-c040-4c51-bcda-da314d24eb76';
 export const intakePdfHref = '/forms/alex-martin-dds-new-patient-form.pdf';
-export const addressLines = ['10752 N. 89th Place, Suite A-107', 'Scottsdale, AZ 85260'];
+export const addressLines = ['10752 N 89th Pl #107', 'Scottsdale, AZ 85260'];
 export const hours = [
   { day: 'Monday', time: '8:00 AM – 5:00 PM' },
   { day: 'Tuesday', time: '7:30 AM – 4:00 PM' },
