@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { phoneHref, phoneLabel } from '../data/site';
+const trail = [{ href: '/404/', label: 'Page Not Found' }];
+const links = [
+  { href: '/our-services/', label: 'Our Services' },
+  { href: '/about-us/', label: 'About Us' },
+  { href: '/new-patients/', label: 'New Patients' },
+  { href: '/contact-us/', label: 'Contact Us' },
+];
+---
+<Base title="Page Not Found | Alex Martin, DDS" description="The page you are looking for could not be found.">
+  <PageHead title="We Couldn’t Find That Page." path="/404/" trail={trail} />
+  <div class="gallery page-inset">
+    <p class="gallery-intro">The page may have moved, or the address may be mistyped. These links will get you back on track.</p>
+    <ul class="notfound-links">{links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+    <p class="gallery-cta">Looking for something specific? Call our office at <a href={phoneHref}>{phoneLabel}</a>.</p>
+    <p style="margin-top:30px"><a class="button" href="/">Back To Home</a></p>
+  </div>
+</Base>

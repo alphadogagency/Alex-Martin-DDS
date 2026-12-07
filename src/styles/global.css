@@ -233,3 +233,5 @@ address{font-style:normal;font-size:16px;line-height:1.7;margin:18px 0 14px}
 .request-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 
 .inline-link{text-decoration:underline;text-underline-offset:4px}
+.notfound-links{list-style:none;margin:26px 0;padding:0;max-width:420px;border-top:1px solid var(--rule)}
+.notfound-links a{display:block;padding:14px 0;border-bottom:1px solid var(--rule);font-size:17px}
