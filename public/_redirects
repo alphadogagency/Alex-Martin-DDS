@@ -1,0 +1,18 @@
+# Old alexmartindds.com URLs that have no page on the new site.
+# Pending Kyle: if the Membership Club or Patient Reviews pages come back, remove their lines.
+/new-patients/special-offers /new-patients/ 301
+/special-offers/* /new-patients/ 301
+/new-patients/dental-insurance-financing/dental-membership-club /new-patients/dental-insurance-financing/ 301
+/dental-membership-plan-vs-dental-insurance-which-is-right-for-you /blog/ 301
+/new-patients/patient-reviews /new-patients/ 301
+/our-services/restorative-dentistry/dental-bridges /our-services/restorative-dentistry/dental-crowns/ 301
+/our-services/restorative-dentistry/dental-fillings /our-services/restorative-dentistry/ 301
+/our-services/restorative-dentistry/dentures /our-services/restorative-dentistry/ 301
+/our-services/oral-surgery/tooth-extractions /our-services/oral-surgery/ 301
+/our-services/root-canals /our-services/oral-surgery/ 301
+/category/* /blog/ 301
+/author/* /blog/ 301
+/feed /blog/ 301
+/sitemap_index.xml /sitemap.xml 301
+/page-sitemap.xml /sitemap.xml 301
+/post-sitemap.xml /sitemap.xml 301
