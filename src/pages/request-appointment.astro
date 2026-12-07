@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import VisitCard from '../components/VisitCard.astro';
+import { phoneHref, phoneLabel } from '../data/site';
+const trail = [{ href: '/request-appointment/', label: 'Request An Appointment' }];
+// Jotform (agency HIPAA account). Notification recipient and thank-you redirect are set in Jotform.
+const formId = '263404531101138';
+---
+<Base title="Request An Appointment | Alex Martin, DDS" description="Request an appointment with Alex Martin, DDS in Scottsdale. Send us your details and our office will contact you to arrange a time.">
+  <PageHead title="Request An Appointment" path="/request-appointment/" trail={trail} />
+  <div class="page-body page-inset">
+    <div class="prose">
+      <p>Send us your details and our office will contact you to arrange a time. A request is not a confirmed appointment until you hear from us.</p>
+      <div class="form-embed">
+        <script is:inline type="text/javascript" src={`https://form.jotform.com/jsform/${formId}`}></script>
+        <noscript><p>The online request form needs JavaScript. You can <a href={`https://form.jotform.com/${formId}`}>open the form on its own page</a> or call <a href={phoneHref}>{phoneLabel}</a>.</p></noscript>
+      </div>
+      <p class="field-note">Prefer to talk to us? Call <a href={phoneHref}>{phoneLabel}</a>.</p>
+    </div>
+    <aside class="page-aside" aria-label="Visit information"><VisitCard /></aside>
+  </div>
+</Base>

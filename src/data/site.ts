@@ -54,6 +54,7 @@ export const mainNav: NavLink[] = [
   ] },
   { label: 'New Patients', href: '/new-patients/', children: [
     { label: 'Your First Visit', href: '/new-patients/' },
+    { label: 'Request An Appointment', href: '/request-appointment/' },
     { label: 'New Patient Form (PDF)', href: intakePdfHref },
     { label: 'Online Patient Forms', href: formsHref, external: true },
     { label: 'Insurance & Financing', href: '/new-patients/dental-insurance-financing/' },
@@ -66,6 +67,7 @@ export const footerNav: NavLink[] = [
   { label: 'Our Services', href: '/our-services/' },
   { label: 'New Patients', href: '/new-patients/' },
   { label: 'Blog', href: '/blog/' },
+  { label: 'Request An Appointment', href: '/request-appointment/' },
   { label: 'Contact Us', href: '/contact-us/' },
   { label: 'Privacy Policy', href: '/privacy-policy/' },
   { label: 'Terms & Conditions', href: '/terms-conditions/' },

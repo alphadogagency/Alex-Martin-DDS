@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { phoneHref, phoneLabel } from '../data/site';
+const trail = [{ href: '/thank-you/', label: 'Thank You' }];
+---
+<Base title="Thank You | Alex Martin, DDS" description="Your appointment request was sent to Alex Martin, DDS.">
+  <PageHead title="Thank You. We Received Your Request." path="/thank-you/" trail={trail} />
+  <div class="gallery page-inset">
+    <p class="gallery-intro">Our office will contact you to arrange a time. Your appointment is not confirmed until you hear from us.</p>
+    <p class="gallery-cta" style="margin-top:18px">Need to reach us sooner? Call <a href={phoneHref}>{phoneLabel}</a>.</p>
+    <p style="margin-top:34px"><a class="button" href="/">Back To Home</a></p>
+  </div>
+</Base>
