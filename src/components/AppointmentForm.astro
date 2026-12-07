@@ -1,0 +1,9 @@
+---
+import { phoneHref, phoneLabel } from '../data/site';
+// Jotform (agency HIPAA account). Notification recipient and thank-you redirect are set in Jotform.
+const formId = '263404531101138';
+---
+<div class="form-embed">
+  <script is:inline type="text/javascript" src={`https://form.jotform.com/jsform/${formId}`}></script>
+  <noscript><p>The online request form needs JavaScript. You can <a href={`https://form.jotform.com/${formId}`}>open the form on its own page</a> or call <a href={phoneHref}>{phoneLabel}</a>.</p></noscript>
+</div>
