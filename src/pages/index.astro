@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import { mapHref as map, videos } from '../data/site';
 const phone = 'tel:+14808601993';
-const map = 'https://www.google.com/maps/search/?api=1&query=Alex+Martin+DDS+10752+N+89th+Place+Scottsdale+AZ+85260';
 const services = [
   { title: 'General & Family Dentistry', text: 'Make room for regular care. Talk with our office about cleanings, exams, and fillings for you and your family.', id: 'family-dentistry', href: '/our-services/family-childrens-dentistry/', more: 'Explore Family Dentistry' },
   { title: 'Dental Crowns', text: 'When a tooth needs more support, start with an examination and a conversation about your options for restorative care.', id: 'dental-crowns', href: '/our-services/restorative-dentistry/dental-crowns/', more: 'Explore Dental Crowns' },
@@ -42,6 +42,12 @@ const services = [
         <div class="service-list" data-reveal>
           {services.map((service) => <details id={service.id} open={service.id === 'family-dentistry'}><summary><h3>{service.title}</h3><svg class="plus" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 12h16M12 4v16" /></svg></summary><div class="service-content"><p>{service.text}</p><a href={service.href}>{service.more}</a><a href={phone}>Call About Your Care</a></div></details>)}
         </div>
+      </section>
+      <section class="videos page-inset" aria-labelledby="videos-title">
+        <h2 id="videos-title" data-reveal>See The Practice<br />On Video.</h2>
+        <ul class="video-list" data-reveal>
+          {videos.map((v) => <li><a href={v.href} target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M10 8.5v7l6-3.5z" /></svg><span>{v.title}<span class="sr-only"> (Opens YouTube In A New Tab)</span></span></a></li>)}
+        </ul>
       </section>
       <section class="visit" id="your-visit" aria-labelledby="visit-title">
         <figure class="visit-photo" data-reveal><img src="/images/front-office.webp" alt="The Alex Martin DDS team at the reception desk" width="1200" height="800" loading="lazy" /></figure>

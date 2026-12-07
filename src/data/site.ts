@@ -1,6 +1,19 @@
 export const phoneHref = 'tel:+14808601993';
 export const phoneLabel = '(480) 860-1993';
-export const mapHref = 'https://www.google.com/maps/search/?api=1&query=Alex+Martin+DDS+10752+N+89th+Place+Scottsdale+AZ+85260';
+export const mapHref = 'https://maps.app.goo.gl/4dEZFjFteSzqmmHG7';
+// Outbound profile links and videos carried over from the current site.
+export const socialLinks = [
+  { label: 'Facebook', href: 'https://www.facebook.com/AlexMartinDDS/' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@AlexMartinDDS-cm6td/videos' },
+  { label: 'Yelp', href: 'https://www.yelp.com/biz/alex-martin-dds-scottsdale' },
+  { label: 'Google Reviews', href: 'https://www.google.com/search?q=Alex+Martin+DDS+10752+N+89th+Pl+%23107%2C+Scottsdale%2C+AZ+85260&rlz=1C1YTUH_enUS989US989&oq=Alex+Martin+DDS+10752+N+89th+Pl+%23107%2C+Scottsdale%2C+AZ+85260&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRirAjIHCAIQIRiPAjIHCAMQIRiPAtIBCDYyNDNqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8#lrd=0x872b753d8ece4da9:0x8a73df81f4950493,1,,,,' },
+];
+export const videos = [
+  { title: 'Welcome To Alex Martin, DDS', href: 'https://www.youtube.com/watch?v=Z46f65jguxQ' },
+  { title: 'Meet Dr. Alex Martin', href: 'https://www.youtube.com/watch?v=9aSrkJiwG1M' },
+  { title: 'Ginny N. Talks About The Work She Has Had Done', href: 'https://www.youtube.com/watch?v=VN9sf2ZoEX8' },
+  { title: 'Michael P. Talks About The Quality Of Care', href: 'https://www.youtube.com/watch?v=WZ50sGP1P9U' },
+];
 export const formsHref = 'https://forms.mydentistlink.com/ab6c17b3-c040-4c51-bcda-da314d24eb76';
 export const intakePdfHref = '/forms/alex-martin-dds-new-patient-form.pdf';
 export const addressLines = ['10752 N. 89th Place, Suite A-107', 'Scottsdale, AZ 85260'];
