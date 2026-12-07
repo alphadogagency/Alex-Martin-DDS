@@ -2,6 +2,7 @@ export const phoneHref = 'tel:+14808601993';
 export const phoneLabel = '(480) 860-1993';
 export const mapHref = 'https://www.google.com/maps/search/?api=1&query=Alex+Martin+DDS+10752+N+89th+Place+Scottsdale+AZ+85260';
 export const formsHref = 'https://forms.mydentistlink.com/ab6c17b3-c040-4c51-bcda-da314d24eb76';
+export const intakePdfHref = '/forms/alex-martin-dds-new-patient-form.pdf';
 export const addressLines = ['10752 N. 89th Place, Suite A-107', 'Scottsdale, AZ 85260'];
 export const hours = [
   { day: 'Monday', time: '8:00 AM – 5:00 PM' },
@@ -53,7 +54,8 @@ export const mainNav: NavLink[] = [
   ] },
   { label: 'New Patients', href: '/new-patients/', children: [
     { label: 'Your First Visit', href: '/new-patients/' },
-    { label: 'New Patient Forms', href: formsHref, external: true },
+    { label: 'New Patient Form (PDF)', href: intakePdfHref },
+    { label: 'Online Patient Forms', href: formsHref, external: true },
     { label: 'Insurance & Financing', href: '/new-patients/dental-insurance-financing/' },
   ] },
   { label: 'Contact Us', href: '/contact-us/' },

@@ -52,6 +52,16 @@ The preview deliberately uses `noindex` in HTML, `public/robots.txt`, and `publi
 
 Before launch, confirm practice details and approved source assets, complete the remaining site content and integrations, and perform the full launch checks. The implementation must retain the original logo, sticky header, title-style heading capitalization, and accessible mobile navigation. Do not add discounts, specials, fabricated reviews, credentials, or emergency-led hero copy.
 
+## New Patient Form PDF
+
+`forms/new-patient-form.html` is the print layout for `public/forms/alex-martin-dds-new-patient-form.pdf`, rebuilt from the practice's Word intake form. After editing it, re-render with:
+
+```sh
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --print-to-pdf="$PWD/public/forms/alex-martin-dds-new-patient-form.pdf" "file://$PWD/forms/new-patient-form.html"
+```
+
+Keep it to two Letter pages.
+
 ## Verification
 
 The production build passes. Desktop, tablet and phone viewport checks covered navigation, keyboard service disclosures, sticky behavior, images and horizontal overflow. Real-device and full production-launch checks remain outstanding.

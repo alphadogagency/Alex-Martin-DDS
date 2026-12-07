@@ -15,6 +15,10 @@ Your initial visit with us will be comprehensive and informative. We'll take the
 
 To ensure your comfort during your visit, we've equipped our operatories with blankets, pillows, and sunglasses.
 
+## New Patient Forms
+
+You can fill out your paperwork before your first visit. [Download the new patient form (PDF)](/forms/alex-martin-dds-new-patient-form.pdf) to print and bring with you, or [complete your forms online](https://forms.mydentistlink.com/ab6c17b3-c040-4c51-bcda-da314d24eb76).
+
 ### Schedule Your New Patient Exam
 
 We believe in a conservative approach to dentistry. We won't recommend unnecessary treatments and prioritize preventive care. Your oral health is our top priority. [Contact our office today](tel:+14808601993) to experience our family atmosphere.
