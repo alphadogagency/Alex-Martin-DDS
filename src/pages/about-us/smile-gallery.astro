@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import { phoneHref, phoneLabel } from '../../data/site';
+const cases = [8, 7, 6, 5, 4, 3, 2, 1];
+---
+<Base title="Smile Gallery | Alex Martin, DDS" description="Want to see what our team can do for your smile prior to scheduling an appointment with us? View our smile gallery here!">
+  <PageHead title="Smile Gallery" path="/about-us/smile-gallery/" />
+  <div class="gallery page-inset">
+    <p class="gallery-intro">See what our team can do for your smile before scheduling an appointment with us. Each pair shows a patient before and after dental care at Alex Martin, DDS.</p>
+    <ul class="gallery-grid">
+      {cases.map((n, i) => <li><figure><img src={`/images/smile-gallery/before-after-${n}.webp`} alt={`Before and after dental care at Alex Martin DDS, patient ${i + 1}`} width="578" height="185" loading={i > 1 ? 'lazy' : undefined} /><figcaption><span>Before</span><span>After</span></figcaption></figure></li>)}
+    </ul>
+    <p class="gallery-cta">Have a question about your own smile? Call our office at <a href={phoneHref}>{phoneLabel}</a>.</p>
+  </div>
+</Base>

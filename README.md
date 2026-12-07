@@ -33,7 +33,9 @@ Cloudflare Pages build settings:
 - `src/layouts/Base.astro`: shared header, navigation, footer and scripts
 - `src/data/site.ts`: phone, address, hours, navigation and the service tree
 - `src/content/pages/`: inner-page copy in Markdown, one file per URL
-- `src/pages/[...slug].astro`: template for those pages
+- `src/content/blog/`: blog posts in Markdown, served at their existing root-level URLs
+- `src/pages/[...slug].astro`: template for inner pages and blog posts
+- `src/pages/blog/index.astro`, `src/pages/about-us/smile-gallery.astro`: blog index and smile gallery
 - `src/pages/contact-us.astro`, `src/pages/our-services/index.astro`: contact page and services hub
 - `src/styles/global.css`: responsive styles
 - `public/images/`: original practice logo and sourced practice photographs

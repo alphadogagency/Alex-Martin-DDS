@@ -1,10 +1,11 @@
 ---
 import { breadcrumbs } from '../data/site';
-interface Props { title: string; path: string }
-const { title, path } = Astro.props;
-const crumbs = breadcrumbs(path);
+interface Props { title: string; path: string; trail?: { href: string; label: string }[]; meta?: string }
+const { title, path, trail, meta } = Astro.props;
+const crumbs = trail ?? breadcrumbs(path);
 ---
 <section class="page-head" aria-labelledby="page-title">
   <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li>{crumbs.map((c, i) => i === crumbs.length - 1 ? <li aria-current="page">{c.label}</li> : <li><a href={c.href}>{c.label}</a></li>)}</ol></nav>
   <h1 id="page-title">{title}</h1>
+  {meta && <p class="page-meta">{meta}</p>}
 </section>

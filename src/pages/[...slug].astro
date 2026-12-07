@@ -3,13 +3,21 @@ import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import VisitCard from '../components/VisitCard.astro';
-import { services, type NavLink } from '../data/site';
+import { services, team, formatDate, type NavLink } from '../data/site';
 
 export async function getStaticPaths() {
   const pages = await getCollection('pages');
-  return pages.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+  const posts = await getCollection('blog');
+  // Blog posts keep their current root-level URLs, e.g. /what-is-a-smile-makeover/.
+  return [
+    ...pages.map((entry) => ({ params: { slug: entry.id }, props: { entry, post: false } })),
+    ...posts.map((entry) => ({ params: { slug: entry.id }, props: { entry, post: true } })),
+  ];
 }
-const { entry } = Astro.props;
+const { entry, post } = Astro.props;
+const isTeam = entry.id === 'about-us/meet-our-team';
+const trail = post ? [{ href: '/blog/', label: 'Blog' }, { href: `/${entry.id}/`, label: entry.data.title }] : undefined;
+const meta = post ? `${formatDate(entry.data.pubDate)} · By Dr. Alex Martin` : undefined;
 const { Content } = await render(entry);
 const path = `/${entry.id}/`;
 
@@ -34,11 +42,13 @@ const photos: Record<string, { src: string; alt: string; width: number; height: 
 const photo = photos[entry.id];
 ---
 <Base title={entry.data.seoTitle} description={entry.data.description}>
-  <PageHead title={entry.data.title} path={path} />
+  <PageHead title={entry.data.title} path={path} trail={trail} meta={meta} />
   <div class="page-body page-inset">
     <article class="prose">
       {photo && <figure class:list={['prose-photo', { portrait: photo.height > photo.width }]}><img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} /></figure>}
       <Content />
+      {isTeam && <section class="team" aria-labelledby="team-title"><h2 id="team-title">Our Team</h2><ul class="team-grid">{team.map((m) => <li><img src={m.src} alt={`${m.name}, ${m.role} at Alex Martin, DDS`} width={m.width} height={m.height} loading="lazy" /><h3>{m.name}</h3><p>{m.role}</p></li>)}</ul></section>}
+      {post && <p class="back-link"><a href="/blog/">Back To The Blog</a></p>}
     </article>
     <aside class="page-aside" aria-label="Visit information">
       <VisitCard />

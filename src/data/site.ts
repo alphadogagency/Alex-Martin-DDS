@@ -44,6 +44,8 @@ export const mainNav: NavLink[] = [
   { label: 'About Us', href: '/about-us/', children: [
     { label: 'About Our Practice', href: '/about-us/' },
     { label: 'Meet Our Team', href: '/about-us/meet-our-team/' },
+    { label: 'Smile Gallery', href: '/about-us/smile-gallery/' },
+    { label: 'Blog', href: '/blog/' },
   ] },
   { label: 'Our Services', href: '/our-services/', children: [
     { label: 'All Dental Services', href: '/our-services/' },
@@ -61,6 +63,7 @@ export const footerNav: NavLink[] = [
   { label: 'About Us', href: '/about-us/' },
   { label: 'Our Services', href: '/our-services/' },
   { label: 'New Patients', href: '/new-patients/' },
+  { label: 'Blog', href: '/blog/' },
   { label: 'Contact Us', href: '/contact-us/' },
   { label: 'Privacy Policy', href: '/privacy-policy/' },
   { label: 'Terms & Conditions', href: '/terms-conditions/' },
@@ -69,13 +72,22 @@ export const footerNav: NavLink[] = [
 
 // Short labels for breadcrumbs and related links.
 export const labels: Record<string, string> = Object.fromEntries([
-  ['/about-us/', 'About Us'], ['/about-us/meet-our-team/', 'Meet Our Team'],
+  ['/about-us/', 'About Us'], ['/about-us/meet-our-team/', 'Meet Our Team'], ['/about-us/smile-gallery/', 'Smile Gallery'], ['/blog/', 'Blog'],
   ['/our-services/', 'Our Services'], ['/new-patients/', 'New Patients'],
   ['/new-patients/dental-insurance-financing/', 'Insurance & Financing'],
   ['/contact-us/', 'Contact Us'], ['/privacy-policy/', 'Privacy Policy'],
   ['/terms-conditions/', 'Terms & Conditions'], ['/accessibility-commitment/', 'Accessibility Commitment'],
   ...flatten(services).map((s) => [s.href, s.label]),
 ]);
+
+export const team = [
+  { name: 'Samantha', role: 'Office Manager', src: '/images/team/samantha.webp', width: 400, height: 560 },
+  { name: 'Cheryl', role: 'Front Office', src: '/images/team/cheryl.webp', width: 400, height: 560 },
+  { name: 'Dominique', role: 'Dental Assistant', src: '/images/team/dominique.webp', width: 400, height: 560 },
+  { name: 'Lauren', role: 'Front/Back Office Staff', src: '/images/team/lauren.webp', width: 400, height: 510 },
+];
+
+export const formatDate = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
 export function breadcrumbs(path: string) {
   const parts = path.split('/').filter(Boolean);

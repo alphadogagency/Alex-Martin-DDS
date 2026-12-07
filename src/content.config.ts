@@ -12,4 +12,15 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { pages };
+const blog = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/blog' }),
+  schema: z.object({
+    title: z.string(),
+    seoTitle: z.string(),
+    description: z.string().default(''),
+    pubDate: z.coerce.date(),
+    source: z.string().optional(),
+  }),
+});
+
+export const collections = { pages, blog };
