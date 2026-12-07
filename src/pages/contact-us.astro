@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { phoneHref, phoneLabel, mapHref, addressLines, hours, formsHref } from '../data/site';
+const arrow = 'M4 12h15M13 6l6 6-6 6';
+---
+<Base title="Contact Us | Alex Martin, DDS" description="Call Alex Martin, DDS in Scottsdale to schedule your next dental appointment. Find our address, phone number, and office hours.">
+  <PageHead title="Contact Us" path="/contact-us/" />
+  <div class="contact page-inset">
+    <div class="contact-details">
+      <h2>Call Our Office</h2>
+      <p>Call to schedule an appointment or ask a question about your visit.</p>
+      <a class="phone-link" href={phoneHref}>{phoneLabel}</a>
+      <h2>Visit Us</h2>
+      <address>Alex Martin, DDS<br />{addressLines[0]}<br />{addressLines[1]}</address>
+      <a class="text-link" href={mapHref} target="_blank" rel="noopener noreferrer">Get Directions <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d={arrow} /></svg><span class="sr-only"> (opens in a new tab)</span></a>
+      <h2>Office Hours</h2>
+      <dl class="hours">{hours.map((h) => <><dt>{h.day}</dt><dd>{h.time}</dd></>)}</dl>
+      <h2>New Patient Forms</h2>
+      <p>Complete your new patient forms online before your appointment.</p>
+      <a class="text-link" href={formsHref} target="_blank" rel="noopener noreferrer">Open New Patient Forms <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d={arrow} /></svg><span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+    <figure class="contact-photo"><img src="/images/office-exterior.webp" alt="The exterior of the Alex Martin DDS office in Scottsdale" width="771" height="680" /></figure>
+  </div>
+</Base>

@@ -1,0 +1,48 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import VisitCard from '../components/VisitCard.astro';
+import { services, type NavLink } from '../data/site';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('pages');
+  return pages.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const path = `/${entry.id}/`;
+
+// Related care: a service's own sub-pages first, otherwise the other pages beside it.
+function locate(links: NavLink[], parent?: NavLink): { node: NavLink; parent?: NavLink; siblings: NavLink[] } | undefined {
+  for (const node of links) {
+    if (node.href === path) return { node, parent, siblings: links.filter((l) => l !== node) };
+    const found = locate(node.children ?? [], node);
+    if (found) return found;
+  }
+}
+const found = locate(services);
+const related: NavLink[] = found
+  ? [...(found.node.children ?? []), ...(found.parent ? [found.parent] : []), ...found.siblings].slice(0, 6)
+  : [];
+
+const photos: Record<string, { src: string; alt: string; width: number; height: number }> = {
+  'about-us': { src: '/images/front-office.webp', alt: 'The Alex Martin DDS team at the reception desk', width: 1200, height: 800 },
+  'about-us/meet-our-team': { src: '/images/dr-martin-portrait.webp', alt: 'Dr. Alex Martin outside the Scottsdale office', width: 900, height: 1260 },
+  'new-patients': { src: '/images/waiting-room.webp', alt: 'Seating and the reception desk inside the Alex Martin DDS office', width: 900, height: 600 },
+};
+const photo = photos[entry.id];
+---
+<Base title={entry.data.seoTitle} description={entry.data.description}>
+  <PageHead title={entry.data.title} path={path} />
+  <div class="page-body page-inset">
+    <article class="prose">
+      {photo && <figure class:list={['prose-photo', { portrait: photo.height > photo.width }]}><img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} /></figure>}
+      <Content />
+    </article>
+    <aside class="page-aside" aria-label="Visit information">
+      <VisitCard />
+      {related.length > 0 && <div class="related"><h2>Related Care</h2><ul>{related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul></div>}
+    </aside>
+  </div>
+</Base>

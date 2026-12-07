@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import VisitCard from '../../components/VisitCard.astro';
+import { services } from '../../data/site';
+const pages = await getCollection('pages');
+const describe = (href: string) => pages.find((p) => `/${p.id}/` === href)?.data.description ?? '';
+---
+<Base title="Dental Services In Scottsdale, AZ | Alex Martin, DDS" description="At Alex Martin, DDS, we offer a wide variety of dental services to meet our patients' needs. View our list of services here.">
+  <PageHead title="Dental Services In Scottsdale, AZ" path="/our-services/" />
+  <div class="page-body page-inset">
+    <div class="prose">
+      <figure class="prose-photo"><img src="/images/operatory.webp" alt="A dental operatory at the Alex Martin DDS office in Scottsdale" width="814" height="560" /></figure>
+      <p>At Alex Martin, DDS, we offer a wide variety of dental services to meet our patients’ needs. The entire family is welcome to visit our dental office in Scottsdale to receive the care they need, whether it’s routine prevention, smile restoration, orthodontics, or more specialized treatments for sleep apnea or TMJ.</p>
+      <ul class="service-index">
+        {services.map((s) => <li>
+          <h2><a href={s.href}>{s.label}</a></h2>
+          <p>{describe(s.href)}</p>
+          {s.children && <ul class="service-children">{s.children.flatMap((c) => [c, ...(c.children ?? [])]).map((c) => <li><a href={c.href}>{c.label}</a></li>)}</ul>}
+        </li>)}
+      </ul>
+    </div>
+    <aside class="page-aside" aria-label="Visit information"><VisitCard /></aside>
+  </div>
+</Base>

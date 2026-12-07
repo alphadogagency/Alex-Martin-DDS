@@ -29,7 +29,12 @@ Cloudflare Pages build settings:
 
 ## Project Structure
 
-- `src/pages/index.astro`: homepage and navigation behavior
+- `src/pages/index.astro`: homepage
+- `src/layouts/Base.astro`: shared header, navigation, footer and scripts
+- `src/data/site.ts`: phone, address, hours, navigation and the service tree
+- `src/content/pages/`: inner-page copy in Markdown, one file per URL
+- `src/pages/[...slug].astro`: template for those pages
+- `src/pages/contact-us.astro`, `src/pages/our-services/index.astro`: contact page and services hub
 - `src/styles/global.css`: responsive styles
 - `public/images/`: original practice logo and sourced practice photographs
 - `DESIGN.md`: implemented design system
@@ -39,7 +44,7 @@ Image provenance is recorded alongside the WebP assets. Fonts are self-hosted th
 
 ## Current Stage
 
-The homepage is ready for review. This repository is not a production deployment. Additional pages and publication follow homepage approval and separate authorization.
+The homepage and the main inner pages (about, team, services, new patients, contact, legal) are built. This repository is not a production deployment; publication follows separate authorization.
 
 The preview deliberately uses `noindex` in HTML, `public/robots.txt`, and `public/_headers`. Reconcile all three during an authorized launch. The current appointment actions are telephone links; there is no appointment form or booking backend.
 

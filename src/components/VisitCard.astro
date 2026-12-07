@@ -1,0 +1,12 @@
+---
+import { phoneHref, phoneLabel, mapHref, addressLines, hours } from '../data/site';
+const arrow = 'M4 12h15M13 6l6 6-6 6';
+---
+<div class="visit-card">
+  <h2>Plan Your Visit</h2>
+  <p>Call our office to arrange an appointment or ask a question about your care.</p>
+  <a class="phone-link" href={phoneHref}>{phoneLabel}</a>
+  <address>{addressLines[0]}<br />{addressLines[1]}</address>
+  <dl class="hours">{hours.map((h) => <><dt>{h.day}</dt><dd>{h.time}</dd></>)}</dl>
+  <a class="text-link light-link" href={mapHref} target="_blank" rel="noopener noreferrer">Get Directions <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d={arrow} /></svg><span class="sr-only"> (opens in a new tab)</span></a>
+</div>

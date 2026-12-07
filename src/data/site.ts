@@ -1,0 +1,86 @@
+export const phoneHref = 'tel:+14808601993';
+export const phoneLabel = '(480) 860-1993';
+export const mapHref = 'https://www.google.com/maps/search/?api=1&query=Alex+Martin+DDS+10752+N+89th+Place+Scottsdale+AZ+85260';
+export const formsHref = 'https://forms.mydentistlink.com/ab6c17b3-c040-4c51-bcda-da314d24eb76';
+export const addressLines = ['10752 N. 89th Place, Suite A-107', 'Scottsdale, AZ 85260'];
+export const hours = [
+  { day: 'Monday', time: '8:00 AM – 5:00 PM' },
+  { day: 'Tuesday', time: '7:30 AM – 4:00 PM' },
+  { day: 'Wednesday', time: '8:00 AM – 5:00 PM' },
+  { day: 'Thursday', time: '7:30 AM – 4:00 PM' },
+  { day: 'Friday', time: 'Closed' },
+];
+
+export interface NavLink { label: string; href: string; external?: boolean; children?: NavLink[] }
+
+// Service tree mirrors the current alexmartindds.com URL structure so existing links keep working.
+export const services: NavLink[] = [
+  { label: 'Family & Children’s Dentistry', href: '/our-services/family-childrens-dentistry/' },
+  { label: 'Preventive Dentistry', href: '/our-services/preventive-dentistry/' },
+  { label: 'Restorative Dentistry', href: '/our-services/restorative-dentistry/', children: [
+    { label: 'Dental Crowns', href: '/our-services/restorative-dentistry/dental-crowns/' },
+    { label: 'Dental Implants', href: '/our-services/restorative-dentistry/dental-implants/', children: [
+      { label: 'All-on-4 Implants', href: '/our-services/restorative-dentistry/dental-implants/all-on-4-implants/' },
+    ] },
+  ] },
+  { label: 'Cosmetic Dentistry', href: '/our-services/cosmetic-dentistry/', children: [
+    { label: 'Dental Veneers', href: '/our-services/cosmetic-dentistry/dental-veneers/' },
+    { label: 'Teeth Whitening', href: '/our-services/cosmetic-dentistry/teeth-whitening/' },
+  ] },
+  { label: 'Clear Aligners', href: '/our-services/invisalign/' },
+  { label: 'Periodontal Treatment', href: '/our-services/periodontal-treatment/' },
+  { label: 'Oral Surgery', href: '/our-services/oral-surgery/' },
+  { label: 'Sedation Dentistry', href: '/our-services/sedation-dentistry/' },
+  { label: 'TMJ Therapy', href: '/our-services/tmj-therapy/' },
+  { label: 'Sleep Apnea', href: '/our-services/sleep-apnea/' },
+  { label: 'Emergency Dentistry', href: '/our-services/emergency-dentistry/' },
+];
+
+export function flatten(links: NavLink[]): NavLink[] {
+  return links.flatMap((l) => [l, ...flatten(l.children ?? [])]);
+}
+
+export const mainNav: NavLink[] = [
+  { label: 'About Us', href: '/about-us/', children: [
+    { label: 'About Our Practice', href: '/about-us/' },
+    { label: 'Meet Our Team', href: '/about-us/meet-our-team/' },
+  ] },
+  { label: 'Our Services', href: '/our-services/', children: [
+    { label: 'All Dental Services', href: '/our-services/' },
+    ...flatten(services),
+  ] },
+  { label: 'New Patients', href: '/new-patients/', children: [
+    { label: 'Your First Visit', href: '/new-patients/' },
+    { label: 'New Patient Forms', href: formsHref, external: true },
+    { label: 'Insurance & Financing', href: '/new-patients/dental-insurance-financing/' },
+  ] },
+  { label: 'Contact Us', href: '/contact-us/' },
+];
+
+export const footerNav: NavLink[] = [
+  { label: 'About Us', href: '/about-us/' },
+  { label: 'Our Services', href: '/our-services/' },
+  { label: 'New Patients', href: '/new-patients/' },
+  { label: 'Contact Us', href: '/contact-us/' },
+  { label: 'Privacy Policy', href: '/privacy-policy/' },
+  { label: 'Terms & Conditions', href: '/terms-conditions/' },
+  { label: 'Accessibility', href: '/accessibility-commitment/' },
+];
+
+// Short labels for breadcrumbs and related links.
+export const labels: Record<string, string> = Object.fromEntries([
+  ['/about-us/', 'About Us'], ['/about-us/meet-our-team/', 'Meet Our Team'],
+  ['/our-services/', 'Our Services'], ['/new-patients/', 'New Patients'],
+  ['/new-patients/dental-insurance-financing/', 'Insurance & Financing'],
+  ['/contact-us/', 'Contact Us'], ['/privacy-policy/', 'Privacy Policy'],
+  ['/terms-conditions/', 'Terms & Conditions'], ['/accessibility-commitment/', 'Accessibility Commitment'],
+  ...flatten(services).map((s) => [s.href, s.label]),
+]);
+
+export function breadcrumbs(path: string) {
+  const parts = path.split('/').filter(Boolean);
+  return parts.map((_, i) => {
+    const href = '/' + parts.slice(0, i + 1).join('/') + '/';
+    return { href, label: labels[href] ?? parts[i] };
+  });
+}
