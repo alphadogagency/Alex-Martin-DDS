@@ -1,5 +1,10 @@
 export const phoneHref = 'tel:+14808601993';
 export const phoneLabel = '(480) 860-1993';
+// Jordan's Tag Manager container for this practice (supplied November 5).
+export const gtmId = 'GTM-KK6KLQBT';
+// Google Ads landing page line. Used on /ppc-general only.
+export const adsPhoneHref = 'tel:+14806319914';
+export const adsPhoneLabel = '(480) 631-9914';
 export const mapHref = 'https://maps.app.goo.gl/4dEZFjFteSzqmmHG7';
 // Outbound profile links and videos carried over from the current site.
 export const socialLinks = [

@@ -1,0 +1,272 @@
+---
+// Google Ads landing page (Jordan's brief, General / Family Dentist ad group).
+// Built in the site's own design. Calls only. No prices or specials, per the site's no-discount rule.
+import Landing from '../layouts/Landing.astro';
+import { adsPhoneHref as tel, adsPhoneLabel as phone, addressLines, hours, mapHref, socialLinks } from '../data/site';
+
+const callLabel = 'Call Alex Martin, DDS at 480-631-9914';
+const reviewCount = '170+';
+const site = 'https://www.alexmartindds.com';
+const hero = { src: '/images/waiting-room.webp', width: 900, height: 600, alt: 'Reception area at Alex Martin, DDS dental office in Scottsdale, AZ' };
+
+// Headline swaps for ?kw= (fixed list only, never the raw query text).
+const headlines: Record<string, [string, string]> = {
+  family: ['Your Family Dentist Near You', 'In Scottsdale, AZ'],
+  kids: ['A Gentle Dentist For Kids And Parents', 'In Scottsdale, AZ'],
+  cleaning: ['Gentle Dental Cleanings In Scottsdale, AZ', 'New Patients Welcome'],
+  newpatients: ['Scottsdale Dentist', 'Accepting New Patients'],
+  general: ['Experienced General Dentist', 'In Scottsdale, AZ'],
+  sameday: ['Need A Dentist Today?', 'Same-Day Appointments In Scottsdale'],
+};
+
+const reviews = [
+  { name: 'Brenda Carpenter', guide: false, text: ['The staff members are friendly and I received two of the best cleanings I\'ve ever had. Dr Martin has repaired two old fillings so far and he knows I\'m very nervous to have dental care. He is patient and makes sure I\'m not in pain. I\'m going to be a long time patient because it\'s a smaller office and I feel so comfortable there. No pushy sales tactics.'] },
+  { name: 'Cannon Couch', guide: false, text: ['Since I have always had such a great experience I referred a family member who has severe dentist anxiety to Dr. Martin\'s office. The staff went above and beyond to make him feel comfortable and at ease from his first visit through all follow-up appointments. He now says he will regularly visit Dr. Martin\'s office with no hesitation or apprehension. We are grateful he is getting the care he needs from such a wonderful dental practice!'] },
+  { name: 'Alyssa Boertman', guide: true, text: ['I have been going to Dr Martin for years. I have had many serious dental issues that he\'s helped me navigate and deal with step by step. He is an incredible dentist and his staff is just as good! I love his dental hygienist, Jen, as well as his office manager who has helped me navigate my insurance plan. Cannot say enough great things about this practice!'] },
+  { name: 'Cori Richman', guide: true, text: ['So.....My long time and loved dentist retired recently and I didn\'t think I would ever find another dental office that I would feel the same with.......well at Dr. Alex Martin\'s and entire staff I\'ve FOUND A HOME.', 'I feel so comfortable I was falling asleep while having crown work done. And they love talking about DOGS my favorite subject.'] },
+];
+
+const values = [
+  { title: 'Privately Owned, Never Corporate', text: 'Dr. Martin has owned and run this practice for over 20 years. You’ll see the same familiar faces, with no pushy sales tactics.' },
+  { title: 'Gentle Care For Nervous Patients', text: 'Anxiety-relieving options, an unhurried pace, and a team that makes sure you’re comfortable at every step.' },
+  { title: 'Advanced, Precise Technology', text: 'Laser cavity detection (Diagnodent), intraoral cameras and digital impressions catch problems early, so treatment is simpler.' },
+];
+
+const services = [
+  { title: 'Dental Cleanings & Exams', text: 'Thorough, gentle cleanings and checkups every six months to keep your smile healthy.' },
+  { title: 'Kids’ Dentistry', text: 'Friendly exams, cleanings and fluoride for children in a calm, welcoming office.' },
+  { title: 'Laser Cavity Detection', text: 'Diagnodent finds decay before it’s visible, so fillings stay small and simple.' },
+  { title: 'Fillings & Crowns', text: 'Natural-looking repairs, with precise digital impressions instead of messy molds.' },
+  { title: 'Emergency Dental Care', text: 'Toothache, broken tooth or lost filling? Call for a same-day emergency appointment.' },
+  { title: 'Gum Disease Treatment', text: 'Scaling, root planing and periodontal care to protect your gums.' },
+];
+
+const steps = [
+  { title: 'Call Us', text: 'Our friendly front office finds a time that works for you (early 7:30 AM appointments on Tuesdays and Thursdays) and checks your insurance.' },
+  { title: 'Relax In A Calm, Comfortable Office', text: 'No rush, no lectures, no pushy sales.' },
+  { title: 'Exam, Cleaning And A Clear Plan', text: 'Dr. Martin shows you what he sees on screen with an intraoral camera and explains your options honestly.' },
+];
+
+const faqs = [
+  { q: 'Are You Accepting New Patients?', a: `Yes! We’re welcoming new patients of all ages. Call ${phone} to book.` },
+  { q: 'Do You See Kids?', a: 'Yes. Dr. Martin provides dental care for patients of all ages, including children: exams, cleanings, fluoride and more, so your whole family can see one dentist.' },
+  { q: 'Can I Get A Same-Day Appointment?', a: `We offer same-day emergency appointments. Call ${phone} and we’ll work to see you quickly.` },
+  { q: 'Do You Accept My Dental Insurance?', a: 'We accept many plans, including Aetna, Blue Cross, Delta Dental, Humana, MetLife and United Concordia. Call and we’ll check your benefits.' },
+  { q: 'What If I Don’t Have Dental Insurance?', a: 'Cherry financing and payment plans are available, and we accept Visa, American Express, MasterCard and Discover. Call and we’ll walk you through your options.' },
+  { q: 'How Often Should I Get A Dental Cleaning?', a: 'Most patients benefit from an exam and professional cleaning about every six months; Dr. Martin may recommend a different schedule based on your oral health.' },
+  { q: 'I’m Nervous About The Dentist. Can You Help?', a: 'Absolutely. Comfort is our priority. We move at your pace, explain every step and offer anxiety-relieving options.' },
+  { q: 'Where Is Your Dental Office?', a: `${addressLines[0]}, ${addressLines[1]}. We’re open Monday–Thursday.` },
+];
+
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'Dentist', name: 'Alex Martin, DDS', url: `${site}/`,
+    logo: `${site}/images/logo.svg`, image: `${site}${hero.src}`, telephone: '+1-480-631-9914',
+    address: { '@type': 'PostalAddress', streetAddress: addressLines[0], addressLocality: 'Scottsdale', addressRegion: 'AZ', postalCode: '85260', addressCountry: 'US' },
+    openingHoursSpecification: [
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Wednesday'], opens: '08:00', closes: '17:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday', 'Thursday'], opens: '07:30', closes: '16:00' },
+    ],
+    areaServed: { '@type': 'City', name: 'Scottsdale, AZ' }, hasMap: mapHref,
+    founder: { '@type': 'Person', name: 'Dr. Alex Martin, DDS' },
+    sameAs: socialLinks.filter((l) => l.label !== 'Google Reviews').map((l) => l.href),
+  },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const mapEmbed = 'https://www.google.com/maps?q=Alex+Martin+DDS,+10752+N+89th+Pl+%23107,+Scottsdale,+AZ+85260&output=embed';
+---
+<Landing title="Dentist In Scottsdale, AZ | Accepting New Patients | Alex Martin, DDS" description={`Trusted family dentist in Scottsdale accepting new patients. Gentle cleanings, kids’ dentistry and same-day emergency appointments. Call ${phone}.`} path="/ppc-general" preloadImage={hero.src} schema={schema}>
+  <section class="lp-hero" aria-labelledby="lp-title" data-cta="hero">
+    <div class="lp-hero-copy">
+      <p class="lp-eyebrow">Alex Martin, DDS · Privately Owned Scottsdale Dentist</p>
+      <h1 id="lp-title"><span id="lp-h1-main">Trusted Family Dentist In Scottsdale, AZ</span> <span id="lp-h1-accent" class="lp-accent">Now Accepting New Patients</span></h1>
+      <script is:inline define:vars={{ headlines }}>
+        var kw = new URLSearchParams(location.search).get('kw');
+        if (kw && Object.prototype.hasOwnProperty.call(headlines, kw)) {
+          document.getElementById('lp-h1-main').textContent = headlines[kw][0];
+          document.getElementById('lp-h1-accent').textContent = headlines[kw][1];
+        }
+      </script>
+      <p class="lp-lead">Gentle dental cleanings, checkups and same-day emergency care for kids and adults. Over 20 years of honest, no-pressure dentistry from a privately owned Scottsdale practice.</p>
+      <a class="button lp-call lp-call-large js-phone" href={tel} aria-label={callLabel}><svg class="lp-phone" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" /></svg>Call {phone}</a>
+      <p class="lp-micro">Call now to book your dental appointment. New patients welcome.</p>
+      <ul class="lp-trust">
+        <li>{reviewCount} Google Reviews</li>
+        <li>Many Insurance Plans Accepted</li>
+        <li>Kids And Adults</li>
+        <li>20+ Years In Scottsdale</li>
+      </ul>
+    </div>
+    <figure class="lp-hero-photo"><img src={hero.src} alt={hero.alt} width={hero.width} height={hero.height} fetchpriority="high" /></figure>
+  </section>
+
+  <section class="lp-section lp-tinted" aria-labelledby="lp-values-title" data-cta="why_us">
+    <div class="lp-head">
+      <p class="lp-eyebrow">The Dental Care You Deserve</p>
+      <h2 id="lp-values-title">A General Dentist In Scottsdale Who Puts Your Comfort First</h2>
+    </div>
+    <ol class="lp-values">
+      {values.map((v) => <li><h3>{v.title}</h3><p>{v.text}</p></li>)}
+    </ol>
+    <figure class="lp-quote"><blockquote>“I received two of the best cleanings I've ever had.”</blockquote><figcaption>Brenda Carpenter, Google Review</figcaption></figure>
+    <a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Call {phone}</a>
+  </section>
+
+  <section class="lp-section" aria-labelledby="lp-reviews-title" data-cta="reviews">
+    <div class="lp-head">
+      <p class="lp-eyebrow">Google Reviews</p>
+      <h2 id="lp-reviews-title">What Our Scottsdale Patients Say About Their Dentist</h2>
+      <p>Reviewed by {reviewCount} patients on Google.</p>
+    </div>
+    <ul class="lp-reviews">
+      {reviews.map((r, i) => <li class="lp-review">
+        <p class="lp-stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <blockquote id={`lp-review-${i}`} class="lp-review-text">{r.text.map((t) => <p>{t}</p>)}</blockquote>
+        <button type="button" class="lp-more" aria-expanded="false" aria-controls={`lp-review-${i}`}>Read More</button>
+        <p class="lp-review-name">{r.name}<span>{r.guide ? 'Local Guide · ' : ''}Google Review</span></p>
+      </li>)}
+    </ul>
+    <div class="lp-actions">
+      <a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Join Our Happy Patients: Call {phone}</a>
+      <a class="text-link" href={mapHref} target="_blank" rel="noopener noreferrer">Read All {reviewCount} Reviews On Google<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </section>
+
+  <section class="lp-section" aria-labelledby="lp-services-title" data-cta="services">
+    <div class="lp-two">
+      <div class="lp-sticky">
+        <p class="lp-eyebrow">Our Services</p>
+        <h2 id="lp-services-title">Complete General Dentistry For The Whole Family</h2>
+        <p>From your child’s first checkup to your own routine dental cleaning, our Scottsdale dental office handles it all under one roof, so your whole family can see one trusted dentist.</p>
+        <a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Call To Schedule Your Cleaning</a>
+        <p class="lp-number">{phone}</p>
+      </div>
+      <div>
+        <ul class="lp-services">
+          {services.map((s) => <li><h3>{s.title}</h3><p>{s.text}</p></li>)}
+        </ul>
+        <p class="lp-also">Also offering dental implants, Invisalign, veneers, teeth whitening, oral surgery, sedation dentistry, TMJ therapy, night guards and snore guards.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-section" aria-labelledby="lp-family-title" data-cta="family">
+    <div class="lp-split">
+      <figure class="lp-photo"><img src="/images/operatory.webp" alt="Treatment room at Alex Martin, DDS, a Scottsdale family dentist" width="814" height="560" loading="lazy" decoding="async" /></figure>
+      <div class="lp-copy">
+        <p class="lp-eyebrow">A Dentist For Kids And Adults</p>
+        <h2 id="lp-family-title">A Family Dentist Near You For Kids, Parents And Grandparents</h2>
+        <p>Looking for a kids’ dentist near you who’s also great with grown-ups? Dr. Martin provides dental care for patients of all ages, including children. Routine exams, professional cleanings, fluoride treatments and friendly hygiene coaching help kids build healthy habits, while parents and grandparents get the same gentle care in the same relaxed office.</p>
+        <ul class="lp-checks">
+          <li>Children’s exams, cleanings and fluoride</li>
+          <li>Custom athletic mouthguards for young athletes</li>
+          <li>Gentle, patient care for anxious kids and adults</li>
+          <li>One trusted dental office for the whole family</li>
+        </ul>
+        <a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Book Your Family’s Appointment</a>
+        <p class="lp-number">{phone}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-section lp-tinted" aria-labelledby="lp-comfort-title" data-cta="comfort">
+    <div class="lp-narrow">
+      <p class="lp-eyebrow">Comfort Comes First</p>
+      <h2 id="lp-comfort-title">Gentle, Judgment-Free Dental Care In Scottsdale</h2>
+      <p>If you’ve put off the dentist because of anxiety, you’re not alone, and you’re in the right place. Our small, privately owned office moves at your pace, explains every step, and offers anxiety-relieving options so you can relax. Many of our patients say they’ve finally found a dental home.</p>
+      <figure class="lp-quote"><blockquote>“The staff went above and beyond to make him feel comfortable and at ease”</blockquote><figcaption>Cannon Couch, Google Review</figcaption></figure>
+      <a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Call {phone}</a>
+      <p class="lp-micro">We’ll take great care of you.</p>
+    </div>
+  </section>
+
+  <section class="lp-band" aria-labelledby="lp-soon-title" data-cta="seen_soon">
+    <h2 id="lp-soon-title">Need A Dentist Today?</h2>
+    <div>
+      <p>Toothache, broken tooth or lost filling? Don’t wait. Call our Scottsdale dental office. Same-day emergency appointments are available.</p>
+      <a class="button lp-light lp-call js-phone" href={tel} aria-label={callLabel}>Call Now: {phone}</a>
+    </div>
+  </section>
+
+  <section class="lp-section" aria-labelledby="lp-insurance-title" data-cta="insurance">
+    <div class="lp-two">
+      <div>
+        <p class="lp-eyebrow">Insurance And Payment</p>
+        <h2 id="lp-insurance-title">Insurance And Easy Payment Options</h2>
+      </div>
+      <div class="lp-copy">
+        <p>We accept many dental insurance plans, including Aetna, Blue Cross, Delta Dental, Humana, MetLife and United Concordia. Our office manager will help you understand your benefits.</p>
+        <p>We also offer Cherry financing and payment plans, and accept Visa, American Express, MasterCard and Discover.</p>
+        <figure class="lp-quote"><blockquote>“his office manager who has helped me navigate my insurance plan”</blockquote><figcaption>Alyssa Boertman, Google Review</figcaption></figure>
+        <a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Call To Check Your Insurance</a>
+        <p class="lp-number">{phone}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-section" aria-labelledby="lp-doctor-title" data-cta="doctor">
+    <div class="lp-split lp-reverse">
+      <figure class="lp-photo lp-portrait"><img src="/images/dr-martin-portrait.webp" alt="Dr. Alex Martin, DDS, family dentist in Scottsdale, AZ" width="900" height="1260" loading="lazy" decoding="async" /></figure>
+      <div class="lp-copy">
+        <p class="lp-eyebrow">Meet Your New Dentist</p>
+        <h2 id="lp-doctor-title">Dr. Alex Martin, DDS: Experienced Scottsdale Dentist</h2>
+        <p>Dr. Alex Martin has been the sole owner of our private practice for over 20 years. A Creighton University–trained dentist, he has completed several hundred hours of postgraduate education to keep his patients comfortable and his care current. He’s an Invisalign Preferred Provider and a member of the American Dental Association, the American Academy of Cosmetic Dentistry, the Arizona Dental Association and the Central Arizona Dental Association.</p>
+        <dl class="lp-stats">
+          <div><dt>Years In Scottsdale</dt><dd>20+</dd></div>
+          <div><dt>Google Reviews</dt><dd>{reviewCount}</dd></div>
+          <div><dt>Privately Owned</dt><dd>100%</dd></div>
+        </dl>
+        <a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Call {phone}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-section lp-tinted" aria-labelledby="lp-visit-title" data-cta="first_visit">
+    <div class="lp-split">
+      <figure class="lp-photo"><img src="/images/front-office.webp" alt="Front office at Alex Martin, DDS in Scottsdale" width="1200" height="800" loading="lazy" decoding="async" /></figure>
+      <div class="lp-copy">
+        <p class="lp-eyebrow">New Patients</p>
+        <h2 id="lp-visit-title">What To Expect At Your First Dental Appointment</h2>
+        <ol class="lp-steps">{steps.map((s) => <li><h3>{s.title}</h3><p>{s.text}</p></li>)}</ol>
+        <a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Call To Book: {phone}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-section" aria-labelledby="lp-location-title" data-cta="location">
+    <div class="lp-head">
+      <p class="lp-eyebrow">Visit Our Scottsdale Office</p>
+      <h2 id="lp-location-title">Conveniently Located Dentist Office In Scottsdale, AZ</h2>
+    </div>
+    <div class="lp-location">
+      <div class="lp-copy">
+        <address>{addressLines[0]}<br />{addressLines[1]}</address>
+        <a class="lp-office-phone js-phone" href={tel} aria-label={callLabel}>{phone}</a>
+        <dl class="hours">{hours.map((h) => <><dt>{h.day}</dt><dd>{h.time}</dd></>)}<dt>Saturday – Sunday</dt><dd>Closed</dd></dl>
+        <p class="lp-also">Proudly serving Scottsdale and the surrounding communities.</p>
+        <div class="lp-actions"><a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Call {phone}</a><a class="text-link" href={mapHref} target="_blank" rel="noopener noreferrer">Get Directions<span class="sr-only"> on Google Maps (opens in a new tab)</span></a></div>
+      </div>
+      <div class="lp-map"><iframe src={mapEmbed} title={`Map of Alex Martin, DDS, ${addressLines[0]}, ${addressLines[1]}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    </div>
+  </section>
+
+  <section class="lp-section" aria-labelledby="lp-faq-title" data-cta="faq">
+    <div class="lp-two">
+      <div class="lp-sticky">
+        <h2 id="lp-faq-title">Frequently Asked Questions</h2>
+        <p>Have a different question? Our front office is happy to help.</p>
+        <a class="button lp-call js-phone" href={tel} aria-label={callLabel}>Call {phone}</a>
+      </div>
+      <div class="lp-faq">
+        {faqs.map((f) => <details><summary><h3>{f.q}</h3><span class="plus" aria-hidden="true"></span></summary><p>{f.a}</p></details>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-band lp-final" aria-labelledby="lp-final-title" data-cta="final">
+    <h2 id="lp-final-title">Ready For A Healthier Smile? Call Your Scottsdale Family Dentist Today.</h2>
+    <p>New patients welcome · Many insurance plans accepted</p>
+    <a class="lp-final-number js-phone" href={tel} aria-label={callLabel}>{phone}</a>
+    <p class="lp-final-hours">Mon & Wed 8 AM–5 PM · Tue & Thu 7:30 AM–4 PM</p>
+  </section>
+</Landing>

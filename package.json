@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node_modules/node/bin/node node_modules/astro/bin/astro.mjs dev --host 127.0.0.1",
-    "build": "node_modules/node/bin/node node_modules/astro/bin/astro.mjs build",
+    "build": "node_modules/node/bin/node node_modules/astro/bin/astro.mjs build && node_modules/node/bin/node scripts/landing-urls.mjs",
     "preview": "node_modules/node/bin/node node_modules/astro/bin/astro.mjs preview --host 127.0.0.1"
   },
   "dependencies": {
