@@ -102,11 +102,17 @@ export const labels: Record<string, string> = Object.fromEntries([
   ...flatten(services).map((s) => [s.href, s.label]),
 ]);
 
-export const team = [
+export const team: { name: string; role: string; src: string; width: number; height: number; bio?: string[] }[] = [
   { name: 'Samantha', role: 'Office Manager', src: '/images/team/samantha.webp', width: 400, height: 560 },
   { name: 'Cheryl', role: 'Front Office', src: '/images/team/cheryl.webp', width: 400, height: 560 },
   { name: 'Dominique', role: 'Dental Assistant', src: '/images/team/dominique.webp', width: 400, height: 560 },
   { name: 'Lauren', role: 'Front/Back Office Staff', src: '/images/team/lauren.webp', width: 400, height: 510 },
+  { name: 'Christina', role: 'Dental Hygienist', src: '/images/team/christina.webp', width: 800, height: 1000 },
+  { name: 'Vera', role: 'Dental Hygienist', src: '/images/team/vera.webp', width: 800, height: 1000, bio: [
+    'Vera has been practicing dental hygiene since 2016. She earned her Bachelor of Science in Dental Hygiene from Loma Linda University in California.',
+    'Vera’s approach to patient care centers around making every patient feel comfortable, cared for, and at ease while providing thorough, high-quality dental hygiene care. She takes pride in building relationships with her patients and creating a positive experience during every visit.',
+    'Outside of the office, Vera loves spending time with her 16-month-old son, Liam. She enjoys traveling to visit family in other states, making memories with friends, and exploring new restaurants.',
+  ] },
 ];
 
 export const formatDate = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });

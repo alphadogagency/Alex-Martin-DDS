@@ -247,3 +247,8 @@ address{font-style:normal;font-size:16px;line-height:1.7;margin:18px 0 14px}
 @media(max-width:760px){.prose-photo.inset{float:none;width:100%;max-width:400px;margin:20px 0}}
 
 .service-index .service-treatments{margin-top:8px;font-size:15px;opacity:.82}
+
+/* Team member bios supplied by the office */
+.team-bio{margin-top:44px;max-width:68ch}
+.team-bio h3{font-size:24px}
+.team-bio p{margin-top:12px}

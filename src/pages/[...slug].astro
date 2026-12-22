@@ -47,7 +47,7 @@ const photo = photos[entry.id];
     <article class="prose">
       {photo && <figure class:list={['prose-photo', { portrait: photo.height > photo.width }]}><img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} /></figure>}
       <Content />
-      {isTeam && <section class="team" aria-labelledby="team-title"><h2 id="team-title">Our Team</h2><ul class="team-grid">{team.map((m) => <li><img src={m.src} alt={`${m.name}, ${m.role} at Alex Martin, DDS`} width={m.width} height={m.height} loading="lazy" /><h3>{m.name}</h3><p>{m.role}</p></li>)}</ul></section>}
+      {isTeam && <section class="team" aria-labelledby="team-title"><h2 id="team-title">Our Team</h2><ul class="team-grid">{team.map((m) => <li><img src={m.src} alt={`${m.name}, ${m.role} at Alex Martin, DDS`} width={m.width} height={m.height} loading="lazy" /><h3>{m.name}</h3><p>{m.role}</p></li>)}</ul>{team.filter((m) => m.bio).map((m) => <div class="team-bio"><h3>{m.name}, {m.role}</h3>{m.bio!.map((t) => <p>{t}</p>)}</div>)}</section>}
       {post && <p class="back-link"><a href="/blog/">Back To The Blog</a></p>}
     </article>
     <aside class="page-aside" aria-label="Visit information">
